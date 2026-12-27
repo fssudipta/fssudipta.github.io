@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Fatima Sad Sudipta</title>
+<meta name="description" content="Software, AI and systems projects by Fatima Sad Sudipta.">
+<link rel="icon" href="images/icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="motion.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="index.html">Fatima Sad Sudipta</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="academics.html">Academics</a>
+      <a href="writing.html">Writing</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="mailto:fatimasadsudipta@gmail.com">Email me</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="title"><div class="wrap"><h1>Projects</h1><p>Things I’ve built for competitions, for courses at BUET, and because I wanted them to exist. My education and milestones are on the <a href="academics.html">Academics</a> page.</p></div></section>
+<section>
+  <div class="wrap feature">
+    <div class="shots">
+      <img src="images/keepr.webp" width="1200" height="800" alt="Keepr’s statistics screen with sample data: reading time, pages, books finished and a chart of daily minutes">
+      <img src="images/keepr-library.webp" width="1200" height="800" alt="Keepr’s library screen with sample books and achievement badges">
+      <img src="images/keepr-circle.webp" width="1200" height="800" alt="Keepr’s reading circle screen, where sample readers share a weekly goal">
+    </div>
+    <div>
+      <h2>Keepr</h2>
+      <p>A reading tracker and small social network for readers, built with a teammate. It times real reading sittings, then turns them into goals, streaks, shelves and shared reading circles.</p>
+      <p class="tech">Next.js, TypeScript, Supabase. In active development.</p>
+      <p><a class="btn" href="https://www.keeprdot.com/">Visit Keepr</a></p>
+    </div>
+  </div>
+</section>
+<section class="tint">
+  <div class="wrap">
+  <div class="seg filters" id="academic" role="group" aria-label="Filter projects" hidden>
+    <button aria-pressed="true" data-show="">All</button>
+    <button aria-pressed="false" data-show="ai">AI and data</button>
+    <button aria-pressed="false" data-show="systems">Systems</button>
+    <button aria-pressed="false" data-show="apps">Apps and games</button>
+    <button aria-pressed="false" data-show="academic">Academics</button>
+  </div>
+  <div class="work">
+    <article data-kind="ai" data-icon="wave">
+      <h3><a href="https://github.com/fssudipta/dheu-agent">SARgonauts</a></h3>
+      <p>Our NASA Space Apps 2025 entry, which I led. AI agents turn ocean-health data into posts, weekly summaries and advocacy letters, alongside a <a href="https://github.com/chikara9099/dheu-ocean-watch">monitoring dashboard</a>.</p>
+      <p class="tech">Python, LangGraph, Gemini, SQLite</p>
+    </article>
+    <article data-kind="ai" data-icon="eye">
+      <h3><a href="https://github.com/fssudipta/onneshon-ruet-cse-fest2k27-datathon">Bangla visual question answering</a></h3>
+      <p>Team DataKoi’s solution for the RUET CSE Fest datathon: answering Bangla multiple-choice questions about images. Both prediction notebooks scored 0.84 to 0.86 on the leaderboard.</p>
+      <p class="tech">Python, Gemma, EasyOCR, Kaggle</p>
+    </article>
+    <article data-kind="systems" data-icon="code">
+      <h3><a href="https://github.com/fssudipta/3-1/tree/main/310_compiler">C-subset compiler</a></h3>
+      <p>Takes a subset of C all the way to x86 assembly: lexer, grammar, nested scopes, code generation and a peephole optimiser.</p>
+      <p class="tech">C++, Flex, ANTLR4, fasm</p>
+    </article>
+    <article data-kind="systems" data-icon="chip">
+      <h3><a href="https://github.com/fssudipta/3-1/tree/main/314_OS">xv6 kernel extensions</a></h3>
+      <p>Ten new system calls for the xv6 teaching kernel, plus a lottery and two-level feedback-queue scheduler.</p>
+      <p class="tech">C, RISC-V</p>
+    </article>
+    <article data-kind="apps" data-icon="ticket">
+      <h3><a href="https://github.com/fssudipta/TickTicki">TickTicki</a></h3>
+      <p>Train, bus and plane ticketing, built by a team of two. Seat selection, sandbox payments, refunds and PDF tickets, with booking rules enforced by the database.</p>
+      <p class="tech">React, Express, PostgreSQL</p>
+    </article>
+    <article data-kind="ai" data-icon="route">
+      <h3><a href="https://github.com/fssudipta/3-1/tree/main/318_AI">AI search experiments</a></h3>
+      <p>A* for the n-puzzle, a Mancala player, simulated annealing for the travelling salesman and GRASP for Max-Cut, each measured and compared.</p>
+      <p class="tech">Python, NumPy, matplotlib</p>
+    </article>
+    <article data-kind="apps" data-icon="trophy">
+      <h3><a href="https://github.com/fssudipta/IPL-Database-System">IPL Database System</a></h3>
+      <p>A client-server desktop app where cricket clubs log in to browse, filter, buy and sell players.</p>
+      <p class="tech">Java, JavaFX, sockets</p>
+    </article>
+    <article data-kind="apps" data-icon="bolt">
+      <h3><a href="https://github.com/fssudipta/Mini-Hogwarts">Mini-Hogwarts</a></h3>
+      <p>My first-term project: three small Harry Potter games in one, with tic-tac-toe, trivia and a twist on rock-paper-scissors.</p>
+      <p class="tech">C/C++, iGraphics</p>
+    </article>
+<!-- academic repositories: start (updated automatically) -->
+    <article data-kind="academic" data-icon="3-1">
+      <h3><a href="https://github.com/fssudipta/3-1">Level 3, Term 1</a></h3>
+      <p>Coursework from my third year, first term: a compiler, an operating-system kernel, assembly, and a set of AI search experiments.</p>
+      <p class="tech">BUET coursework</p>
+    </article>
+    <article data-kind="academic" data-icon="2-2">
+      <h3><a href="https://github.com/fssudipta/2-2">Level 2, Term 2</a></h3>
+      <p>Coursework from my second year, second term: software design, performance testing, signal processing, and a paper presentation.</p>
+      <p class="tech">BUET coursework</p>
+    </article>
+    <article data-kind="academic" data-icon="2-1">
+      <h3><a href="https://github.com/fssudipta/2-1_Offline-Online">Level 2, Term 1</a></h3>
+      <p>My lab work from the first term of second year at BUET (January 2025 session): advanced data structures and graph algorithms in C++ (CSE 208), and SQL / PL/SQL on Oracle (CSE 216).</p>
+      <p class="tech">BUET coursework</p>
+    </article>
+    <article data-kind="academic" data-icon="1-2">
+      <h3><a href="https://github.com/fssudipta/1-2">Level 1, Term 2</a></h3>
+      <p>My lab work from the second term of first year at BUET (January 2024 session): data structures, object-oriented programming in C++ and Java, and part 1 of the Java term project.</p>
+      <p class="tech">BUET coursework</p>
+    </article>
+    <article data-kind="academic" data-icon="gate">
+      <h3><a href="https://github.com/fssudipta/MIPS">MIPS Simulation</a></h3>
+      <p>A coursework-style team project that builds the main pieces of a small MIPS-like CPU as Logisim circuits: register file, ALU, data memory, control unit and instruction fetch.</p>
+      <p class="tech">University work</p>
+    </article>
+    <article data-kind="academic" data-icon="terminal">
+      <h3><a href="https://github.com/fssudipta/solutions">C Programming Solutions</a></h3>
+      <p>My solutions to C programming exercises from my first year at BUET (2024): textbook chapter exercises, a loops problem set from a course teacher, bitwise-operator practice and a few in-class examples.</p>
+      <p class="tech">C</p>
+    </article>
+<!-- academic repositories: end -->
+  </div>
+  </div>
+</section>
+<section id="more">
+  <div class="wrap split">
+    <h2>More repositories</h2>
+    <ul class="articles repos">
+        <li><div><a href="https://github.com/fssudipta/web-development-project">Musicophilia</a><p>A small static music website built during a HackCSB web-development workshop: a landing page of new releases, a profile page, and a "Your Music" page where a short JavaScript form adds tracks to your own list.</p><p class="tech">CSS</p></div><time datetime="2026-12">Dec 2026</time></li>
+        <li><div><a href="https://github.com/fssudipta/java">java</a><p class="tech">Java</p></div><time datetime="2024-12">Dec 2024</time></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>Email is best: <a href="mailto:fatimasadsudipta@gmail.com">fatimasadsudipta@gmail.com</a></p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/fs-sudipta/">LinkedIn</a>
+      <a href="https://github.com/fssudipta">GitHub</a>
+      <a href="https://codeforces.com/profile/fss_paradox">Codeforces</a>
+      <a href="https://leetcode.com/u/fss_paradox/">LeetCode</a>
+      <a href="https://www.kaggle.com/fatimasadsudipta">Kaggle</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

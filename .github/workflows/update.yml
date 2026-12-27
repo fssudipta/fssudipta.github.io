@@ -1,0 +1,42 @@
+name: Update site
+
+on:
+  schedule:
+    - cron: '23 2,14 * * *' # 8:23 am and 8:23 pm in Dhaka
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+  push:
+    paths: ['scripts/*.py', .github/workflows/update.yml]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Articles from TBS Graduates
+        run: python3 scripts/update_articles.py
+      # Runs even if the step above failed, so one site being down never blocks the other
+      - name: Repositories from GitHub
+        if: ${{ !cancelled() }}
+        run: python3 scripts/update_repos.py
+      - name: Save changes
+        if: ${{ !cancelled() }}
+        run: |
+          if git diff --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update articles and repositories"
+          git push
+          # Republish the site if GitHub Pages is on
+          if [ "$GITHUB_REF_NAME" = main ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "GitHub Pages is not on yet"
+          fi
