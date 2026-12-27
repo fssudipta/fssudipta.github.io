@@ -17,7 +17,7 @@ from update_articles import ROOT, replace
 USER = 'fssudipta'
 
 # Repository names to keep off the site
-HIDE = {'fssudipta', 'portfolio'}
+HIDE = {'fssudipta', 'portfolio', 'fatima-sad-sudipta-portfolio'}
 
 # A repository counts as academic if its name looks like a term (3-1), it has the
 # topic "academic" on GitHub, or its title or summary mentions one of these
